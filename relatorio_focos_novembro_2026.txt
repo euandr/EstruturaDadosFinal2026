@@ -1,0 +1,43 @@
+RELATÓRIO DE FOCOS DE CALOR NO MARANHÃO
+Fonte: Banco de Dados de Queimadas do INPE
+Período: novembro de 2026
+
+1. CONSULTA POR MUNICÍPIO
+Grajaú: 85 focos detectados no mês.
+
+2. ESTATÍSTICAS GERAIS
+Total de focos detectados: 7519
+Municípios com registros: 213
+Média diária: 250.63 focos por dia
+
+3. DEZ MUNICÍPIOS COM MAIS FOCOS
+1. SANTA LUZIA — 302 focos (4.02% do total)
+2. ARAME — 215 focos (2.86% do total)
+3. CODÓ — 191 focos (2.54% do total)
+4. MARAJÁ DO SENA — 188 focos (2.50% do total)
+5. BOM JARDIM — 185 focos (2.46% do total)
+6. BARRA DO CORDA — 164 focos (2.18% do total)
+7. CAXIAS — 158 focos (2.10% do total)
+8. TIMBIRAS — 148 focos (1.97% do total)
+9. CHAPADINHA — 143 focos (1.90% do total)
+10. COROATÁ — 136 focos (1.81% do total)
+
+4. DEZ MUNICÍPIOS COM MENOS FOCOS ENTRE OS REGISTRADOS
+1. NOVA COLINAS — 1 focos
+2. PORTO RICO DO MARANHÃO — 1 focos
+3. SÃO LUÍS — 1 focos
+4. PAÇO DO LUMIAR — 1 focos
+5. SÃO PEDRO DA ÁGUA BRANCA — 2 focos
+6. TRIZIDELA DO VALE — 2 focos
+7. CENTRAL DO MARANHÃO — 2 focos
+8. BELA VISTA DO MARANHÃO — 2 focos
+9. BELÁGUA — 3 focos
+10. DAVINÓPOLIS — 3 focos
+
+5. FOCOS POR BIOMA
+Cerrado — 4261 focos (56.67% do total)
+Amazônia — 3196 focos (42.51% do total)
+Caatinga — 62 focos (0.82% do total)
+
+6. CONCLUSÃO
+SANTA LUZIA liderou o ranking de novembro, com 302 focos detectados, o equivalente a 4.02% dos registros do estado.
