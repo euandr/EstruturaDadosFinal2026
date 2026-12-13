@@ -23,21 +23,22 @@ Média diária: 250.63 focos por dia
 10. COROATÁ — 136 focos (1.81% do total)
 
 4. DEZ MUNICÍPIOS COM MENOS FOCOS ENTRE OS REGISTRADOS
-1. NOVA COLINAS — 1 focos
-2. PORTO RICO DO MARANHÃO — 1 focos
+1. PORTO RICO DO MARANHÃO — 1 focos
+2. PAÇO DO LUMIAR — 1 focos
 3. SÃO LUÍS — 1 focos
-4. PAÇO DO LUMIAR — 1 focos
-5. SÃO PEDRO DA ÁGUA BRANCA — 2 focos
-6. TRIZIDELA DO VALE — 2 focos
-7. CENTRAL DO MARANHÃO — 2 focos
-8. BELA VISTA DO MARANHÃO — 2 focos
-9. BELÁGUA — 3 focos
-10. DAVINÓPOLIS — 3 focos
+4. NOVA COLINAS — 1 focos
+5. CENTRAL DO MARANHÃO — 2 focos
+6. BELA VISTA DO MARANHÃO — 2 focos
+7. TRIZIDELA DO VALE — 2 focos
+8. SÃO PEDRO DA ÁGUA BRANCA — 2 focos
+9. ALCÂNTARA — 3 focos
+10. CAJAPIÓ — 3 focos
 
 5. FOCOS POR BIOMA
 Cerrado — 4261 focos (56.67% do total)
-Amazônia — 3196 focos (42.51% do total)
 Caatinga — 62 focos (0.82% do total)
+Amazônia — 3196 focos (42.51% do total)
 
 6. CONCLUSÃO
 SANTA LUZIA liderou o ranking de novembro, com 302 focos detectados, o equivalente a 4.02% dos registros do estado.
+O pico diário ocorreu em 24/11/2026, com 1.188 focos detectados (15,80% do total do mês).
